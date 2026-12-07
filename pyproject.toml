@@ -1,0 +1,15 @@
+[project]
+name = "intelligent-document-assistant"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "langchain>=0.3.30",
+    "langchain-community>=0.3.31",
+    "langchain-core>=0.3.86",
+    "langchain-milvus>=0.2.1",
+    "langchain-ollama>=0.3.10",
+    "pymilvus>=2.6.18",
+    "pypdf>=6.21.4",
+    "python-dotenv>=1.2.1",
+    "streamlit>=1.50.0",
+]

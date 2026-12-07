@@ -1,0 +1,18 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment variables
+.env
+
+# Vector database
+data/vector_db/
+
+# macOS
+.DS_Store
+
+# User uploaded documents
+data/documents/*
+!data/documents/.gitkeep

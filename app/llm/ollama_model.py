@@ -1,0 +1,12 @@
+
+from langchain_ollama import ChatOllama
+
+from app.config.settings import settings
+
+
+def get_llm():
+    return ChatOllama(
+        model=settings.LLM_MODEL,
+        base_url=settings.OLLAMA_BASE_URL,
+        temperature=settings.LLM_TEMPERATURE,
+    )
