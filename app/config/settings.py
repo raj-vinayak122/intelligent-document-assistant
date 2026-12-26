@@ -12,20 +12,23 @@ load_dotenv(BASE_DIR / ".env")
 
 
 class Settings:
-    # Ollama
-    OLLAMA_BASE_URL = os.getenv(
-        "OLLAMA_BASE_URL", "http://localhost:11434"
+
+     # Docker Model Runner - LLM
+    DOCKER_MODEL_RUNNER_BASE_URL = os.getenv(
+        "DOCKER_MODEL_RUNNER_BASE_URL",
+        "http://localhost:12434/engines/v1"
     )
 
+
     # LLM
-    LLM_MODEL = os.getenv("LLM_MODEL", "llama3.2:1b")
+    LLM_MODEL = os.getenv("LLM_MODEL", "docker.io/ai/smollm2:latest")
     LLM_TEMPERATURE = float(
         os.getenv("LLM_TEMPERATURE", "0")
     )
 
     # Embeddings
     EMBEDDING_MODEL = os.getenv(
-        "EMBEDDING_MODEL", "nomic-embed-text"
+        "EMBEDDING_MODEL", "ai/nomic-embed-text-v1.5"
     )
 
     # Milvus Lite

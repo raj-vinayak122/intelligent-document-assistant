@@ -4,7 +4,6 @@ from io import BytesIO
 from pypdf import PdfReader
 from langchain_core.documents import Document
 
-
 def load_uploaded_file(uploaded_file) -> list[Document]:
     documents = []
     file_name = uploaded_file.name

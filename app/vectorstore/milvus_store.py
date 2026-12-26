@@ -21,7 +21,7 @@ def create_vector_store(documents):
         connection_args={
             "uri": settings.MILVUS_DB_PATH
         },
-        drop_old=False,
+        drop_old=True,
     )
 
     return vector_store
